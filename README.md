@@ -1,7 +1,7 @@
 
 ## ☕ Support my work
 
-If it can be free, it should be free.
+If it can be free, keep it free. Just making cool stuff and sharing it with everyone :)
 
 If you find my projects useful, consider supporting their development.
 
